@@ -1,6 +1,6 @@
 # Antigua and Barbuda: case law in git
 
-Judgments of the Eastern Caribbean Supreme Court in and for Antigua and Barbuda (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council and the Caribbean Court of Justice where the court site lists them for Antigua and Barbuda, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/antigua-barbuda/): one file and one commit per decision, dated noon America/Antigua on the day of judgment the court records. Private.
+Judgments of the Eastern Caribbean Supreme Court in and for Antigua and Barbuda (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council and the Caribbean Court of Justice where the court site lists them for Antigua and Barbuda, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/antigua-barbuda/): one file and one commit per decision, dated noon America/Antigua on the day of judgment the court records.
 
 **What is in it now:** 1126 decisions (857 High Court, 261 Court of Appeal, 6 Privy Council, 1 Caribbean Court of Justice, 1 Industrial Court), 1991 to 2026, under `caribbean-court-of-justice/`, `court-of-appeal/`, `high-court/`, `industrial-court/`, `privy-council/`, by year. The site lists 1,360 Antigua and Barbuda entries; the rest are listed below.
 
